@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <!--icon link-->
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+  <!--css link-->
+  <link rel="stylesheet" href="./css/output.css">
+
+  <!--font awesome link-->
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+/>
+
+  <!--font family link-->
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&display=swap" rel="stylesheet">
+  
+  <title>Frontend Mentor | Manage landing page</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 0.6875rem; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+
+<body class="bg-[url('./images/bg-tablet-pattern.svg')] bg-cover bg-center bg-no-repeat min-h-screen md:px-8">
+
+  <!--Header Section-->
+  <header class="flex gap-4 items-center justify-between px-4 py-8">
+    <!--logog/heading-->
+    <img src="./images/logo.svg" alt="logo">
+
+    <!--desktop menu items-->
+    <div>
+      <ul class="hidden md:flex gap-4">
+        <li class="text-[#666770] text-base hover:text-[#f3603c]"><a href="#">Pricing</a></li>
+        <li class="text-[#666770] text-base hover:text-[#f3603c]"><a href="#">Product</a></li>
+        <li class="text-[#666770] text-base hover:text-[#f3603c]"><a href="#">About Us</a></li>
+        <li class="text-[#666770] text-base hover:text-[#f3603c]"><a href="#">Careers</a></li>
+        <li class="text-[#666770] text-base hover:text-[#f3603c]"><a href="#">Community</a></li>
+      </ul>
+    </div>
+
+    <!--get started button-->
+    <div>
+      <button class="hidden md:flex bg-[#f3603c] px-4 py-2 text-white text-xl font-bold rounded-3xl hover:bg-orange-700">Get Started</button>
+    </div>
+
+    <!--mobile menu-->
+  <div class="relative">
+    <button class="hamburger md:hidden relative" onclick="toggleMenu()">
+      <img id="hamburger-icon" src="./images/icon-hamburger.svg" alt="hamburger">
+      <img id="close-icon" src="./images/icon-close.svg" alt="close" class="hidden">
+    </header>
+
+     <ul class="mobile-menu hidden flex flex-col gap-4 text-xl text-center font-bold fixed top-20 left-1/2 -translate-x-1/2 bg-white w-[90%] py-4 px-6 rounded-2xl" id="mobile-menu">
+        <li class="text-[#26324c] text-base hover:text-[#f3603c]"><a href="#">Pricing</a></li>
+        <li class="text-[#26324c] text-base hover:text-[#f3603c]"><a href="#">Product</a></li>
+        <li class="text-[#26324c] text-base hover:text-[#f3603c]"><a href="#">About Us</a></li>
+        <li class="text-[#26324c] text-base hover:text-[#f3603c]"><a href="#">Careers</a></li>
+        <li class="text-[#26324c] text-base hover:text-[#f3603c]"><a href="#">Community</a></li>
+      </ul>
+  </div>      
+  </header>
+
+
+  <!--Hero Section-->
+  <section class="md:flex gap-4 items-center md:mt-12  bg-gradient-to-t from-[var(--mobile-bottom-color) via-[var(--mobile-middle-color)] to-[var(--mobile-top-color)] md:bg-none">
+  <!--hero image-->
+  <img class="md:w-1/2" src="./images/illustration-intro.svg" alt="hero-image">
+
+  <!--Hero text-->
+  <div class="p-4 flex flex-col items-center justify-center">
+    <h1 style="font-family: 'Be Vietnam Pro', sans-serif;" class="text-[#26324c] text-3xl w-full md:text-4xl font-bold text-center md:text-start">Bring everyone together to build better products</h1>
+
+    <p class="text-[#b5b6ba] w-full mt-4 text-xl text-center md:text-start md:text-2xl">Manage makes it simple for software teams to plan day-to-day tasks while keeping the larger team goals in view.</p>
+
+    <!--get started button-->
+    <div class="flex items-center justify-center mt-6">
+      <button class="bg-[#f4603d] text-white font-bold px-6 py-3 rounded-3xl hover:bg-red-600">Get Started</button>
+    </div>
+  </div>
+  </section>
+
+
+  <!--About section-->
+  <section class="mt-8 p-6 md:flex md:gap-10 justify-center">
+    <!--main text-->
+    <div class="mb-6">
+      <h2 class="text-2xl text-[#26324c] font-bold text-center w-full md:text-start mb-4">What's different about Manage</h2>
+
+      <p class="text-[#b5b6ba] text-xl w-full text-center md:text-start">Manage provides all the functionality your team needs, without the complexity. Our software is tailor-made for modern digital product teams.</p>
+    </div>
+
+    <!--about flex-->
+    <div class="md:flex flex-col md:gap-6">
+      <!--card 1-->
+      <div class="mb-4">
+        <div class="flex items-center gap-2 bg-[#fff0eb] rounded-tl-3xl rounded-bl-3xl rounded-br-3xl rounded-tr-3xl h-10">
+          <p class="bg-[#f4603d] text-white font-bold text-base px-4 py-2 rounded-3xl w-17 h-10 flex items-center justify-center">01</p>
+          <h3 class="font-bold text-[#26324c] text-base flex items-center justify-center">Track company-wide progress</h3>
+        </div>
+        <div>
+          <p class="text-[#b5b6ba] mt-4">See how your day-to-day tasks fit into the wider vision. Go from tracking progress at the milestone level all the way done to the smallest of details. Never lose sight of the bigger picture again.</p>
+        </div>
+      </div>
+
+       <!--card 2-->
+      <div class="mb-4">
+        <div class="flex items-center gap-2 bg-[#fff0eb] rounded-tl-3xl rounded-bl-3xl  rounded-br-3xl rounded-tr-3xl h-10">
+          <p class="bg-[#f4603d] text-white font-bold text-base px-4 py-2 rounded-3xl w-17 h-10 flex items-center justify-center">02</p>
+          <h3 class="font-bold text-[#26324c] text-base flex items-center justify-center">Advanced built-in reports</h3>
+        </div>
+        <div>
+          <p class="text-[#b5b6ba] mt-4">Set internal estimates and track progress toward company goals. Our customisable dashboard helps you build out the reports you need to keep key stakeholders informed.</p>
+        </div>
+      </div>
+
+      <!--card 3-->
+      <div class="mb-4">
+        <div class="flex items-center gap-2 bg-[#fff0eb] rounded-tl-3xl rounded-bl-3xl  rounded-br-3xl rounded-tr-3xl h-10">
+          <p class="bg-[#f4603d] text-white font-bold text-base px-4 py-2 rounded-3xl w-17 h-10 flex items-center justify-center">02</p>
+          <h3 class="font-bold text-[#26324c] text-base flex items-center justify-center">Everything you need in one place</h3>
+        </div>
+        <div>
+          <p class="text-[#b5b6ba] mt-4">Stop jumping from one service to another to communicate, store files, track tasks and share documents. Manage offers an all-in-one team productivity solution.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--Testimonials Section-->
+  <section>
+    <!--heading-->
+    <h2 class="font-bold text-xl text-center mb-12">What they've said</h2>
+
+    <!--testimonial grids-->
+    <div class="flex flex-col gap-12 mb-8 md:grid md:grid-cols-3">
+      <!--card 1-->
+      <div id="card1" class="relative bg-[#fafafa] flex flex-col gap-4 justify-center items-center p-4 mx-6 shadow-2xl">
+        <!--avatar-->
+        <img class="absolute -top-8 w-20 h-20 rounded-full" src="./images/Chinaza pic.jpg" alt="anisha">
+        <!--Name-->
+        <p class="font-bold text-[#2b3047] mt-12">Chinazam Sandra</p>
+        <!--Testimony-->
+        <p class="text-[#c7c6ca] text-center">"Manage has supercharged our team's workflow. They maintain visibility on larger milstones at all times keeps everyone motivated"</p>
+      </div>
+
+      <!--card 2-->
+      <div id="card2" class="hidden md:block relative bg-[#fafafa] flex flex-col gap-4 justify-center items-center p-4 mx-6 shadow-2xl">
+        <!--avatar-->
+        <img class="absolute -top-8 w-20 h-20 rounded-full" src="./images/Kezie pic.png" alt="anisha">
+        <!--Name-->
+        <p class="font-bold text-[#2b3047] mt-12">Paschal Nwaokwe</p>
+        <!--Testimony-->
+        <p class="text-[#c7c6ca] text-center">"We have been able to cancel so many other subscriptions since using Manage. There is no more acros-channel confusion and everyone is much more focused."</p>
+      </div>
+
+      <!--card 3-->
+      <div id="card3" class="hidden md:block relative bg-[#fafafa] flex flex-col gap-4 justify-center items-center p-4 mx-6 shadow-2xl">
+        <!--avatar-->
+        <img class="absolute -top-8 w-20 h-20 rounded-full" src="./images/My pic.png" alt="anisha">
+        <!--Name-->
+        <p class="font-bold text-[#2b3047] mt-12">Kelechi Eze</p>
+        <!--Testimony-->
+        <p class="text-[#c7c6ca] text-center">"Manage allow us to provide structure and product that keeps us organized and focused. I can't stop recommending them to everyone I talk to!"</p>
+      </div>
+    </div>
+
+    <!--get started button-->
+      <div class="flex justify-center mt-6 w-full">
+      <button class="bg-[#f4603d] text-white font-bold px-6 py-3 rounded-3xl hover:bg-red-600">Get Started</button>
+    </div>
+
+    <!--dots-->
+    <div class="flex items-center justify-center gap-2 mt-6 mb-6 md:hidden">
+      <button id="dot1" class="dot w-3 h-3 rounded-full bg-[#f4603d]"></button>
+      <button id="dot2" class="dot w-3 h-3 rounded-full bg-[#f4603d]"></button>
+      <button id="dot3" class="dot w-3 h-3 rounded-full bg-[#f4603d]"></button>
+    </div>
+  </section>
+
+  <!--first footer-->
+  <div class="bg-[#f4603d] py-6 px-18 mt-4 md:flex md:items-center md:justify-between md:gap-4">
+    <h2 class="text-2xl text-center md:text-left text-white font-bold">Simplify how your team works today.</h2>
+
+    <div class="flex justify-center mt-6">
+      <button class="text-[#f4603d] bg-white font-bold px-6 py-3 rounded-3xl hover:bg-red-600 hover:text-white">Get Started</button>
+    </div>
+  </div>
+
+  <!--second footer-->
+  <div class="md:hidden bg-[#26324c] pt-12 pb-8 flex flex-col items-center justify-center gap-6">
+    <!--input/label-->
+    <div>
+      <input type="email" placeholder="Update in your inbox" class="p-4 bg-white rounded-full text-sm shadow-sm outline-none w-56 h-10">
+      <button class="text-sm bg-[#f4603d] text-white rounded-3xl px-6 py-3 font-semibold h-10 hover:opacity-80 transition" for="">Go</button>
+    </div>
+
+    <!--anchor links-->
+    <div class="flex gap-12">
+      <!--first line-->
+      <div class="text-white">
+        <ul class="leading-loose">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Pricing</a></li>
+          <li><a href="#">Products</a></li>
+          <li><a href="#">About Us</a></li>
+        </ul>
+      </div>
+
+       <!--second line-->
+      <div class="text-white">
+        <ul class="leading-loose">
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Community</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!--social icons-->
+    <div class="flex gap-8 text-white text-2xl">
+      <img src="./images/icon-facebook.svg" alt="facebook-icon">
+      <img src="./images/icon-youtube.svg" alt="youtube-icon">
+      <img src="./images/icon-twitter.svg" alt="twitter-icon">
+      <img src="./images/icon-pinterest.svg" alt="pinterest-icon">
+      <img src="./images/icon-instagram.svg" alt="instagram-icon">
+    </div>
+
+    <!--logo-->
+    <img class="bg-white/70 px-6 py-3 rounded-lg" src="./images/logo.svg" alt="logo">
+
+      <!--main footer-->
+  <div>
+    <p class="text-white/50">Copyright 2026. All Rights Reserved</p>
+  </div>
+  </div>
+
+  <!--Desktop Footer-->
+  <div class="hidden md:flex gap-8 items-start justify-between text-black bg-gray-500 py-6 px-8">
+    <!--logo/socials-->
+    <div class="flex flex-col gap-8">
+      <img class="mt-4" src="./images/logo.svg" alt="logo">
+      <!--social icons-->
+      <div class="flex gap-2 text-white text-2xl">
+        <img src="./images/icon-facebook.svg" alt="facebook-icon">
+        <img src="./images/icon-youtube.svg" alt="youtube-icon">
+        <img src="./images/icon-twitter.svg" alt="twitter-icon">
+        <img src="./images/icon-pinterest.svg" alt="pinterest-icon">
+        <img src="./images/icon-instagram.svg" alt="instagram-icon">
+      </div>
+    </div>
+
+    <!--firs-links-->
+    <div class="text-white flex flex-col gap-2">
+        <ul class="leading-loose">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Pricing</a></li>
+          <li><a href="#">Products</a></li>
+          <li><a href="#">About Us</a></li>
+        </ul>
+    </div>
+
+    <!--second-links-->
+    <div class="text-white flex flex-col gap-4">
+        <ul class="leading-loose">
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Community</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+    </div>
+
+    <!--last column-->
+    <div class="flex flex-col gap-4">
+       <!--input/button-->
+      <div>
+        <input type="email" placeholder="Update in your inbox" class="p-4 bg-white rounded-full text-sm shadow-sm outline-none w-56 h-10">
+        <button class="text-sm bg-[#f4603d] text-white rounded-3xl px-6 py-3 font-semibold h-10 hover:opacity-80 transition" for="">Go</button>
+      </div>
+
+      <!--copyright-->
+      <p class="text-white/50">Copyright 2026. All Rights Reserved</p>
+    </div>
+  </div>
+
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Kelechi Eze</a>.
+  </footer>
+
+  <!--JavaScript-->
+  <script>
+
+    //grabbing elements
+    const card1= document.getElementById("card1");
+    const card2= document.getElementById("card2");
+    const card3= document.getElementById("card3");
+
+    const dot1= document.getElementById("dot1");
+    const dot2= document.getElementById("dot2");
+    const dot3= document.getElementById("dot3");
+
+    const dots = document.querySelectorAll(".dot");
+
+    // clicking on dot 1
+    dot1.addEventListener("click", () => {
+      card1.classList.remove("hidden");
+      card2.classList.add("hidden");
+      card3.classList.add("hidden");
+    })
+
+    // clicking on dot 2
+    dot2.addEventListener("click", () => {
+      card1.classList.add("hidden");
+      card2.classList.remove("hidden");
+      card3.classList.add("hidden");
+    })
+
+     // clicking on dot 3
+      dot3.addEventListener("click", () => {
+      card1.classList.add("hidden");
+      card2.classList.add("hidden");
+      card3.classList.remove("hidden");
+    })
+
+    //function to toggle mobile menu
+    function toggleMenu() {
+      const hamburgerIcon = document.getElementById("hamburger-icon");
+      const closeIcon = document.getElementById("close-icon");
+      const mobileMenu= document.getElementById("mobile-menu");
+
+      mobileMenu.classList.toggle("hidden");
+      hamburgerIcon.classList.toggle("hidden");
+      closeIcon.classList.toggle("hidden");
+    }
+
+    //function for changing clicked dot color
+    dots.forEach(dot => {
+      dot.addEventListener("click", () => {
+        //reset all dots to default color
+        dots.forEach(d => {
+          d.classList.remove("bg-[#f4603d]");
+          d.classList.add("bg-gray-400");
+        });
+        //set clicked dot to active color
+        dot.classList.remove("bg-gray-400");
+        dot.classList.add("bg-[#f4603d]");
+      });
+    });
+  </script>
+</body>
+</html>
